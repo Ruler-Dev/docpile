@@ -1,0 +1,9 @@
+services:
+  docpile:
+    build: .
+    ports:
+      - "3778:3778"
+    volumes:
+      - ./data:/app/data
+      - ./docpile.config.json:/app/docpile.config.json:ro
+    restart: unless-stopped

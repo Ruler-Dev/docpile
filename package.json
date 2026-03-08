@@ -1,0 +1,37 @@
+{
+  "name": "docpile",
+  "version": "0.1.0",
+  "description": "Self-hosted documentation MCP server - scrape, index, and serve docs to any LLM",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "docpile": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["mcp", "documentation", "llm", "self-hosted", "offline", "scraper"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^11.8.1",
+    "cheerio": "^1.0.0",
+    "commander": "^13.1.0",
+    "drizzle-orm": "^0.39.3",
+    "node-cron": "^3.0.3",
+    "turndown": "^7.2.0",
+    "undici": "^7.3.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.13.4",
+    "@types/node-cron": "^3.0.11",
+    "@types/turndown": "^5.0.5",
+    "drizzle-kit": "^0.30.5",
+    "typescript": "^5.7.3"
+  }
+}

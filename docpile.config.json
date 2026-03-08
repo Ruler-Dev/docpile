@@ -1,0 +1,16 @@
+{
+  "libraries": [
+    {
+      "name": "React",
+      "slug": "facebook/react",
+      "docUrl": "https://react.dev/reference"
+    }
+  ],
+  "settings": {
+    "dbPath": "./data/docpile.db",
+    "updateIntervalHours": 24,
+    "maxChunkTokens": 1500,
+    "httpPort": 3778,
+    "rateLimitPerMinute": 30
+  }
+}
