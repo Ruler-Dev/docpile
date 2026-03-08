@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="docs/logo.png" alt="DocPile" width="200" />
-</p>
+
+</p><img width="1024" height="1024" alt="00128_" src="https://github.com/user-attachments/assets/f4873eea-cb5b-49d6-a0cd-045461608193" />
+
 
 <h1 align="center">docpile</h1>
 
